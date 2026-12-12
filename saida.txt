@@ -1,0 +1,59 @@
+Passo 1 (início): 0 W
+Painel: consumo total = 10 W
+Painel: consumo total = 110 W
+Passo 2 (pressionar 0): 110 W
+Painel: consumo total = 120 W
+Passo 3 (pressionar 1): 120 W
+Painel: consumo total = 110 W
+Painel: consumo total = 10 W
+Painel: consumo total = 0 W
+Painel: consumo total = 1200 W
+Alerta: consumo passou de 1000 W
+Passo 4 (pressionar 2): 1200 W
+Painel: consumo total = 0 W
+Painel: consumo total = 10 W
+Painel: consumo total = 110 W
+Painel: consumo total = 120 W
+Passo 5 (desfazer): 120 W
+Painel: consumo total = 110 W
+Painel: consumo total = 10 W
+Painel: consumo total = 0 W
+Painel: consumo total = 1200 W
+Alerta: consumo passou de 1000 W
+Passo 6 (refazer): 1200 W
+Passo 7 (pressionar 3): 1200 W
+Passo 8 (desfazer): 1200 W
+Painel: consumo total = 0 W
+Painel: consumo total = 10 W
+Painel: consumo total = 110 W
+Painel: consumo total = 120 W
+Passo 9 (desfazer): 120 W
+Painel: consumo total = 110 W
+Painel: consumo total = 100 W
+Painel: consumo total = 0 W
+Passo 10 (desfazer duas vezes): 0 W
+Nada para desfazer
+Passo 11 (desfazer): 0 W
+--- Log de eventos ---
+Lâmpada da sala: ligado
+TV da sala: ligado
+Lâmpada da cozinha: ligado
+Lâmpada da sala: desligado
+TV da sala: desligado
+Lâmpada da cozinha: desligado
+Ar do quarto: ligado
+Ar do quarto: desligado
+Lâmpada da sala: ligado
+TV da sala: ligado
+Lâmpada da cozinha: ligado
+Lâmpada da sala: desligado
+TV da sala: desligado
+Lâmpada da cozinha: desligado
+Ar do quarto: ligado
+Ar do quarto: desligado
+Lâmpada da sala: ligado
+TV da sala: ligado
+Lâmpada da cozinha: ligado
+Lâmpada da cozinha: desligado
+Lâmpada da sala: desligado
+TV da sala: desligado
