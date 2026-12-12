@@ -77,4 +77,11 @@ public abstract class Dispositivo implements ElementoCasa{
     public void inscreverEmTodos(ObservadorCasa o){
         inscrever(o);
     }
+
+    @Override
+    public List<Dispositivo> dispositivos(){
+        List<Dispositivo> lista = new ArrayList<>();
+        lista.add(this);
+        return lista;
+    }
 }

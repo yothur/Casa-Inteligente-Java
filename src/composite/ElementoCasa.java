@@ -2,6 +2,8 @@ package composite;
 
 import observer.ObservadorCasa;
 
+import java.util.List;
+
 public interface ElementoCasa {
     String nome();
     void ligar();
@@ -9,4 +11,5 @@ public interface ElementoCasa {
     double consumoWatts();
     void exibir(int nivel);
     void inscreverEmTodos(ObservadorCasa o );
+    List<Dispositivo> dispositivos();
 }
