@@ -1,5 +1,7 @@
 package composite;
 
+import observer.ObservadorCasa;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -63,5 +65,10 @@ public class Grupo implements ElementoCasa{
         }
     }
 
-
+    @Override
+    public void inscreverEmTodos(ObservadorCasa o){
+        for (ElementoCasa elementoCasa : elementosCasa){
+            elementoCasa.inscreverEmTodos(o);
+        }
+    }
 }
