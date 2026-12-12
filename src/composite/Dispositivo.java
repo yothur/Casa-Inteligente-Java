@@ -1,9 +1,15 @@
 package composite;
 
+import observer.ObservadorCasa;
+
+import java.util.ArrayList;
+import java.util.List;
+
 public abstract class Dispositivo implements ElementoCasa{
     public String nome;
     public double potencia;
     public boolean estado;
+    public List<ObservadorCasa> observadores = new ArrayList<>();
 
     public Dispositivo(String nome, double potencia){
         this.nome = nome;
@@ -18,12 +24,18 @@ public abstract class Dispositivo implements ElementoCasa{
 
     @Override
     public void ligar() {
-        this.estado = true;
+        if (!this.estado) {
+            this.estado = true;
+            avisar();
+        }
     }
 
     @Override
     public void desligar() {
-        this.estado = false;
+        if (this.estado) {
+            this.estado = false;
+            avisar();
+        }
     }
 
     @Override
@@ -44,5 +56,25 @@ public abstract class Dispositivo implements ElementoCasa{
             texto = "ligado";
         }
         System.out.println(this.nome + " [" + texto + "]");
+
+    }
+
+    public void inscrever(ObservadorCasa o){
+        observadores.add(o);
+    }
+
+    public void cancelar(ObservadorCasa o){
+        observadores.remove(o);
+    }
+
+    public void avisar(){
+        for (ObservadorCasa o: observadores){
+            o.dispositivoMudou(this);
+        }
+    }
+
+    @Override
+    public void inscreverEmTodos(ObservadorCasa o){
+        inscrever(o);
     }
 }

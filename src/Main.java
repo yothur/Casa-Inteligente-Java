@@ -2,6 +2,9 @@ import composite.ArCondicionado;
 import composite.Grupo;
 import composite.Lampada;
 import composite.Televisao;
+import observer.AlertaConsumo;
+import observer.LogEventos;
+import observer.PainelConsumo;
 
 public class Main {
     public static void main(String[] args) {
@@ -25,11 +28,14 @@ public class Main {
         casa.adicionar(terreo);
         casa.adicionar(andarSuperior);
 
-        System.out.println(casa.consumoWatts());
-        casa.ligar();
-        System.out.println(casa.consumoWatts());
-        sala.desligar();
-        System.out.println(casa.consumoWatts());
-        casa.exibir(0);
+        PainelConsumo painel = new PainelConsumo(casa);
+        LogEventos log = new LogEventos();
+        AlertaConsumo alerta = new AlertaConsumo(casa, 1000);
+        casa.inscreverEmTodos(painel);
+        casa.inscreverEmTodos(log);
+        casa.inscreverEmTodos(alerta);
+
+        sala.ligar();
+        quarto.ligar();
     }
 }
